@@ -4,6 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "deploy": "gh-pages -d dist",
     "dev": "node --import tsx server.ts",
     "start": "node --import tsx server.ts",
     "build": "node --import tsx ./node_modules/vite/bin/vite.js build",
