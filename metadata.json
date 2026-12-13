@@ -1,0 +1,6 @@
+{
+  "name": "Sanctuary Ledger — Church Attendance & Member System",
+  "description": "Online church attendance, QR check-in, 700+ member directory, family search, weekly tithes record, and Excel reporting system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
